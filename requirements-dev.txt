@@ -1,0 +1,2 @@
+# Pinned CI lint dependency for Python 3.12.
+yamllint==1.38.0
